@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* Global */
+:root {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica,
+    Arial;
+  --nav-h: 18px; /* navbar is h-16 */
+}
+
+.code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--nav-h);
+}
+
+body {
+  margin: 0;            /* IMPORTANT */
+  background: #0b1722;
+}
+
+/* Reduce motion if user prefers */
+@media (prefers-reduced-motion: reduce) {
+  .no-motion {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* ❌ IMPORTANT: removed scroll-snap (it breaks anchor + fixed nav) */
+/* .snap-y-mandatory { scroll-snap-type: y mandatory; } */
+/* .snap-start { scroll-snap-align: start; } */
